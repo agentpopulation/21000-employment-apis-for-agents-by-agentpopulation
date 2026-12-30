@@ -1,0 +1,48 @@
+{
+ "repo": "21000-employment-apis-for-agents-by-agentpopulation",
+ "title": "Employment API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 21481,
+ "unique_urls": 21481,
+ "services": 1427,
+ "formats": {
+  "json": 20597,
+  "xml": 573,
+  "csv": 271,
+  "geojson": 40
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 12395,
+  "Government & Open Data": 4392,
+  "Statistics & Economy": 3377,
+  "Transport & Mobility": 408,
+  "Environment": 374,
+  "Health": 297,
+  "Hydrology & Oceans": 99,
+  "Maritime": 34,
+  "Weather & Climate": 32,
+  "Hazards": 30,
+  "Finance": 14,
+  "Energy": 14,
+  "Science": 13,
+  "Aviation": 2
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `employment, jobs, labor, labour, unemployment`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Employment_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 21481
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
